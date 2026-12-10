@@ -1,8 +1,5 @@
 # Open Problem Solutions in Quantum Theory and Lattice Models
 
-**Bowei Liu**  
-Department of Physics, Princeton University, Princeton, New Jersey 08544, USA
-
 Three research reports on reversible dynamics, lattice tilings, and the energy gap of a quantum spin chain. December 2026.
 
 | Problem and abstract | Full report |
