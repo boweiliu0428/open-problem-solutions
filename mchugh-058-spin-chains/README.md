@@ -1,5 +1,10 @@
-# McHugh 058 · Spin-chain spectral gaps
+# Recovering the gap of a long spin ring from short intervals
 
-Can a calculation on a short interval recover the energy gap of a long spin ring? The report proves convergence for chains with a positive periodic gap and a unique injective matrix product ground state, and gives rates under stronger boundary assumptions.
+**Bowei Liu**  
+Department of Physics, Princeton University, Princeton, New Jersey 08544, USA
 
-[Read the PDF (4 pages)](report.pdf) · [Read or edit the Markdown manuscript](manuscript.md)
+## Abstract
+
+How accurately can a calculation on a short interval bound the energy of the cheapest excitation on a long spin ring? For a frustration-free nearest-neighbor chain with a positive periodic gap, we prove that the local bounds of Rai and collaborators converge to that gap if the unique infinite-volume frustration-free state is an injective matrix product state. The proof modifies two end buffers to close each interval into a ring. It controls the energy at the join even when an open interval has extra zero-energy states. At interval length $n$, the error is $O((\log n)/n)$ when sufficiently long open intervals have exactly the canonical boundary space, and $O(1/n)$ when a fixed block has only the product vacuum.
+
+[Download the report (PDF)](report.pdf?raw=true)
